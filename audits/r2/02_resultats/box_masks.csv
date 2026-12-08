@@ -1,0 +1,31 @@
+rule,feature,bins_allowed,bin_indices
+center,ph,3,2 3 4
+center,ec,3,2 3 4
+center,water_temp,6,1 2 3 4 5 6
+center,air_temp,5,2 3 4 5 6
+center,rh,5,2 3 4 5 6
+overlap,ph,3,2 3 4
+overlap,ec,4,2 3 4 5
+overlap,water_temp,8,0 1 2 3 4 5 6 7
+overlap,air_temp,5,2 3 4 5 6
+overlap,rh,7,1 2 3 4 5 6 7
+center_four_channels,ph,3,2 3 4
+center_four_channels,ec,3,2 3 4
+center_four_channels,water_temp,8,0 1 2 3 4 5 6 7
+center_four_channels,air_temp,5,2 3 4 5 6
+center_four_channels,rh,5,2 3 4 5 6
+overlap_four_channels,ph,3,2 3 4
+overlap_four_channels,ec,4,2 3 4 5
+overlap_four_channels,water_temp,8,0 1 2 3 4 5 6 7
+overlap_four_channels,air_temp,5,2 3 4 5 6
+overlap_four_channels,rh,7,1 2 3 4 5 6 7
+center_train_q01_q99,ph,3,2 3 4
+center_train_q01_q99,ec,3,2 3 4
+center_train_q01_q99,water_temp,6,1 2 3 4 5 6
+center_train_q01_q99,air_temp,5,2 3 4 5 6
+center_train_q01_q99,rh,5,2 3 4 5 6
+overlap_train_q01_q99,ph,3,2 3 4
+overlap_train_q01_q99,ec,4,2 3 4 5
+overlap_train_q01_q99,water_temp,8,0 1 2 3 4 5 6 7
+overlap_train_q01_q99,air_temp,5,2 3 4 5 6
+overlap_train_q01_q99,rh,7,1 2 3 4 5 6 7

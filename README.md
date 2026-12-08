@@ -1,6 +1,6 @@
-# PhyCoMPS: Auditable Matrix-Product-State Priors and Bounded Recurrent Decoding for Hydroponic Sensor Time Series
+# Sensitivity of Exact Latent-Prior Audits to Bin Admissibility in Bounded Time-Series Generation
 
-Research code and post-hoc validation results for **PhyCoMPS: Auditable Matrix-Product-State Priors and Bounded Recurrent Decoding for Hydroponic Sensor Time Series**.
+Research code and post-hoc validation results for **Sensitivity of Exact Latent-Prior Audits to Bin Admissibility in Bounded Time-Series Generation**.
 
 **Authors:** Tarik Idrissi, Abdessamad El Rharras, Rachid Saadane.
 
@@ -8,6 +8,14 @@ Research code and post-hoc validation results for **PhyCoMPS: Auditable Matrix-P
 
 ## Research overview
 PhyCoMPS combines context-conditioned matrix-product-state (MPS) Born priors, exact auditing of discrete latent admissibility, recurrent decoding and smooth bounded outputs for hydroponic multivariate time series. Its experiments distinguish latent prior probabilities from output containment, and compare structured and IID configurations as well as direct and residual decoders.
+
+## Release v1.3
+
+Release v1.3 aligns the software metadata with the current manuscript title and adds the R2 post-hoc audit scripts and their recorded aggregate outputs under `audits/r2/`. No training is launched and the archived training algorithms are unchanged.
+
+The current analysis distinguishes the five-channel center mask (0/234 observed windows accepted), the center mask with water temperature unrestricted (234/234, mean allowed masses 0.30851 and 0.12752), and the positive-overlap mask (234/234, masses 0.48284 and 0.48266). These are probabilities of different events in frozen priors, not evidence of improved continuous generation or actuator causality.
+
+See [`audits/r2/README.md`](audits/r2/README.md) for reproducibility instructions and the external-input requirements. The scripts named `check_prior_and_data_r2.py`, `check_output_sensitivity_r2.py`, and `plot_audit_sensitivity_r2.py` are supplied byte-for-byte from the companion verification archive. `audits/r2/SOURCE_SHA256.csv` records their provenance.
 
 ## Repository status
 This public research subset provides archived code, aggregate results and supplementary validation utilities. It does not contain all private training artifacts. Author-owned software is licensed under GNU GPL version 3 only (GPL-3.0-only), which permits commercial use subject to its terms. No DOI or journal acceptance is asserted.
@@ -51,7 +59,7 @@ Please cite PhyCoMPS and the associated unpublished research manuscript when usi
 
 This scientific citation request is not an additional condition of the GPL and does not restrict private use. Preserve copyright and license notices as required by the GPL. See `LICENSE` and `COPYRIGHT.md`. Third-party notices and licenses remain applicable. The software license does not automatically license external datasets, the manuscript or result tables.
 
-Release `v1.2` repairs the release-manifest digests for six documentary files in immutable `v1.1` and adds the two seed-level tables. The historical `v1.1` release is not modified. The corrected manifest verifies this version's files; it does not establish fresh training or access to undistributed inputs.
+The historical release `v1.2` repairs the release-manifest digests for six documentary files in immutable `v1.1` and adds the two seed-level tables. The historical `v1.1` release is not modified. The corrected manifest verifies this version's files; it does not establish fresh training or access to undistributed inputs.
 
 `docs/VALIDATION_REPORT.md` preserves historical local-validation notes, which may reflect an earlier licensing status. Refer to `LICENSE` and current repository metadata for present software terms.
 

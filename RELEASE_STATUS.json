@@ -23,5 +23,9 @@
   "immutable_release_source_commit": "8b70aa8e0e1cbe100b05dbdddc3a78bcdb5565af",
   "immutable_release_verified": true,
   "release_publication_date": "2026-10-11",
-  "release_note": "v1.1 is the independently verified immutable predecessor; v1.2 preparation does not alter it."
+  "release_note": "Historical immutable-release fields identify the verified predecessor. Version 1.3 adds the revised manuscript metadata and unchanged R2 audit scripts; no new training is performed.",
+  "current_software_version": "1.3",
+  "current_manuscript_title": "Sensitivity of Exact Latent-Prior Audits to Bin Admissibility in Bounded Time-Series Generation",
+  "current_release_tag": "v1.3",
+  "current_release_date": "2026-12-08"
 }

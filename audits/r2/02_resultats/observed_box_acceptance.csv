@@ -1,0 +1,17 @@
+split,rule,windows,passing_windows,passing_sites
+train,center,1323,0,0.9611211892164273
+train,overlap,1323,1222,0.9973570168808265
+train,center_four_channels,1323,1058,0.9810594608213656
+train,overlap_four_channels,1323,1222,0.9973570168808265
+train,center_train_q01_q99,1323,0,0.9611211892164273
+train,overlap_train_q01_q99,1323,1222,0.9973570168808265
+train,continuous,1323,111,0.9840375409423029
+train,continuous_four_channels,1323,1072,0.984695452254976
+holdout,center,234,0,0.9809188034188034
+holdout,overlap,234,234,1.0
+holdout,center_four_channels,234,234,1.0
+holdout,overlap_four_channels,234,234,1.0
+holdout,center_train_q01_q99,234,0,0.9809188034188034
+holdout,overlap_train_q01_q99,234,234,1.0
+holdout,continuous,234,32,0.9965313390313391
+holdout,continuous_four_channels,234,234,1.0

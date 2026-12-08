@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite PhyCoMPS in publications using this software; see CITATION.bib for the associated unpublished manuscript. Citation is requested, not an additional GPL condition."
 license: GPL-3.0-only
-title: "PhyCoMPS: Auditable Matrix-Product-State Priors and Bounded Recurrent Decoding for Hydroponic Sensor Time Series"
+title: "Sensitivity of Exact Latent-Prior Audits to Bin Admissibility in Bounded Time-Series Generation"
 type: software
 authors:
   - family-names: Idrissi
@@ -13,3 +13,5 @@ authors:
 abstract: "Research code and post-hoc validation for hydroponic time-series generation. Public code and aggregate results; complete training reproduction is not claimed."
 repository-code: "https://github.com/t0628930/phycomps"
 url: "https://github.com/t0628930/phycomps"
+version: "1.3"
+date-released: "2026-12-08"

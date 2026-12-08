@@ -1,0 +1,27 @@
+{
+  "absolute_tolerance_per_channel": 1e-06,
+  "strict_and_tolerance_summary": {
+    "full": {
+      "strict_violation": 1.994301994301994e-05,
+      "violation_score": 0.0,
+      "strict_opi": 0.9712499581028993,
+      "operational_plausibility_index": 0.9712599296128708
+    },
+    "prior_iid_uniform": {
+      "strict_violation": 0.037586894586894584,
+      "violation_score": 0.0,
+      "strict_opi": 0.8534582226052814,
+      "operational_plausibility_index": 0.8722516698987286
+    }
+  },
+  "holm_significant_after_tolerance": [
+    "stat_fid",
+    "acf_error",
+    "std_ratio_error",
+    "delta_std_ratio_error",
+    "operational_plausibility_index"
+  ],
+  "zero_difference_metrics": [
+    "violation_score"
+  ]
+}

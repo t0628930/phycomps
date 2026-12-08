@@ -1,0 +1,11 @@
+{
+  "source": "PhyCoMPS_VJCS_Dossier_de_preuves_R2.zip/02_resultats/canonical_metrics_by_seed.csv",
+  "source_sha256": "870aae47d0c31120787dfc842e58c828496776b0645f833d048d214774cc534d",
+  "public_sha256": "860ffe9b68ca33b2328d1b90f15da3062daf64c2949506426690157595096072",
+  "location_metadata_redacted": {
+    "source_path": 75,
+    "source_artifact": 75,
+    "canonical_array_dir": 75
+  },
+  "numeric_values_changed": false
+}
